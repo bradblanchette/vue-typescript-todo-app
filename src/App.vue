@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import TodoInput from './components/TodoInput.vue'
+import TodoList from './components/TodoList.vue'
 </script>
 
 <template>
@@ -9,7 +10,11 @@ import TodoInput from './components/TodoInput.vue'
       <TodoInput />
     </div>
   </header>
-  <main></main>
+  <main>
+    <div class="container">
+      <TodoList />
+    </div>
+  </main>
   <footer></footer>
 </template>
 
