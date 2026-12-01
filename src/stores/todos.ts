@@ -14,5 +14,9 @@ export const useTodoStore = defineStore('todo', () => {
     })
   }
 
-  return { todos, addTodo }
+  function deleteTodo(id: string) {
+    todos.value = todos.value.filter((t) => t.id !== id)
+  }
+
+  return { todos, addTodo, deleteTodo }
 })
