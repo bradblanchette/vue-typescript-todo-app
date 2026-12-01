@@ -22,4 +22,8 @@ const props = defineProps<{
 li {
   list-style: none;
 }
+article {
+  display: flex;
+  justify-content: space-between;
+}
 </style>
