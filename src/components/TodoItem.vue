@@ -7,7 +7,11 @@ const props = defineProps<{
 </script>
 
 <template>
-  <li>{{ todo.content }}</li>
+  <li>
+    <article>
+      <span>{{ todo.content }}</span>
+    </article>
+  </li>
 </template>
 
 <style scoped>
