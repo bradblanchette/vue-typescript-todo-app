@@ -15,7 +15,11 @@ import TodoList from './components/TodoList.vue'
       <TodoList />
     </div>
   </main>
-  <footer></footer>
+  <footer>
+    <div class="container">
+      <small>Created by Brad Blanchette &copy; {{ new Date().getFullYear() }}</small>
+    </div>
+  </footer>
 </template>
 
 <style scoped>
