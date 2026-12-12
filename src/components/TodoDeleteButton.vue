@@ -11,7 +11,7 @@ const props = defineProps<{
 
 <template>
   <button class="outline" @click="store.deleteTodo(todo.id)">
-    <i class="fa-solid fa-trash-can"></i>
+    <i class="fa-solid fa-trash-can fa-fw"></i>
   </button>
 </template>
 
