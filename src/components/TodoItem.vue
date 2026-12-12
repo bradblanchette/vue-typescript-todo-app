@@ -11,7 +11,7 @@ const props = defineProps<{
   <li>
     <article>
       <span>{{ todo.content }}</span>
-      <div>
+      <div class="controls">
         <TodoDeleteButton :todo="todo" />
       </div>
     </article>
@@ -25,5 +25,9 @@ li {
 article {
   display: flex;
   justify-content: space-between;
+}
+article .controls {
+  display: flex;
+  gap: 0.5rem;
 }
 </style>
