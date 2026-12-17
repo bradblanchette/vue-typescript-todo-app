@@ -19,6 +19,14 @@ export const useTodoStore = defineStore('todo', () => {
     todos.value = todos.value.filter((t) => t.id !== id)
   }
 
+  function editTodo(id: string) {
+    const todo = todos.value.find((t) => t.id === id)
+
+    if (todo) {
+      todo.editing = !todo.editing
+    }
+  }
+
   function completeTodoToggle(id: string) {
     const todo = todos.value.find((t) => t.id === id)
 
@@ -27,5 +35,5 @@ export const useTodoStore = defineStore('todo', () => {
     }
   }
 
-  return { todos, addTodo, deleteTodo, completeTodoToggle }
+  return { todos, addTodo, deleteTodo, editTodo, completeTodoToggle }
 })
