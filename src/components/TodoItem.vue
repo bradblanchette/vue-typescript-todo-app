@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { Todo } from '@/types/todo'
 import TodoDeleteButton from './TodoDeleteButton.vue'
+import TodoEditButton from './TodoEditButton.vue'
 import TodoCompleteButton from './TodoCompleteButton.vue'
 
 const props = defineProps<{
@@ -14,6 +15,7 @@ const props = defineProps<{
       <span>{{ todo.content }}</span>
       <div class="controls">
         <TodoCompleteButton :todo="todo" />
+        <TodoEditButton :todo="todo" />
         <TodoDeleteButton :todo="todo" />
       </div>
     </article>
