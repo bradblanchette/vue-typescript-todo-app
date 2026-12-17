@@ -10,6 +10,7 @@ export const useTodoStore = defineStore('todo', () => {
       id: crypto.randomUUID(),
       content: content,
       complete: false,
+      editing: false,
       createdDate: new Date(),
     })
   }
