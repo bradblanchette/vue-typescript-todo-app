@@ -3,6 +3,7 @@ import type { Todo } from '@/types/todo'
 import TodoDeleteButton from './TodoDeleteButton.vue'
 import TodoEditButton from './TodoEditButton.vue'
 import TodoCompleteButton from './TodoCompleteButton.vue'
+import TodoEditInput from './TodoEditInput.vue'
 
 const props = defineProps<{
   todo: Todo
@@ -12,7 +13,8 @@ const props = defineProps<{
 <template>
   <li>
     <article>
-      <span>{{ todo.content }}</span>
+        <span v-if="!todo.editing">{{ todo.content }}</span>
+        <TodoEditInput v-else :todo="todo" />
       <div class="controls">
         <TodoCompleteButton :todo="todo" />
         <TodoEditButton :todo="todo" />
