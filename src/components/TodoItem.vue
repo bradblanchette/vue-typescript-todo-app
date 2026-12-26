@@ -13,8 +13,10 @@ const props = defineProps<{
 <template>
   <li>
     <article>
+      <div class="content">
         <span v-if="!todo.editing">{{ todo.content }}</span>
         <TodoEditInput v-else :todo="todo" />
+      </div>
       <div class="controls">
         <TodoCompleteButton :todo="todo" />
         <TodoEditButton :todo="todo" />
@@ -31,6 +33,12 @@ li {
 article {
   display: flex;
   justify-content: space-between;
+}
+article .content {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  align-items: center;
 }
 article .controls {
   display: flex;
