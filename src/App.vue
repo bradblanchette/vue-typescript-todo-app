@@ -34,9 +34,9 @@ import TodoList from './components/TodoList.vue'
   flex: 1;
 }
 .app header .container h1 {
-  margin-top: 1rem;
+  margin-top: 2rem;
 }
 .app footer {
-  margin-bottom: 1rem;
+  margin-bottom: 2rem;
 }
 </style>
