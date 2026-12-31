@@ -7,7 +7,9 @@ const store = useTodoStore()
 </script>
 
 <template>
-  <TodoCompletedFilter v-if="store.todos.some((todo) => todo.complete)" />
+  <div class="list-controls-container">
+    <TodoCompletedFilter v-if="store.todos.some((todo) => todo.complete)" />
+  </div>
   <ul>
     <TodoItem v-for="todo in store.todos" :key="todo.id" :todo="todo" />
   </ul>
@@ -16,5 +18,8 @@ const store = useTodoStore()
 <style scoped>
 ul {
   padding: 0;
+}
+.list-controls-container {
+  height: 33.75px;
 }
 </style>
