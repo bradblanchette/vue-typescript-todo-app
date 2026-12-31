@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import TodoInput from './components/TodoInput.vue'
 import TodoList from './components/TodoList.vue'
+import TodoChangeTheme from './components/TodoChangeTheme.vue'
 </script>
 
 <template>
@@ -19,6 +20,7 @@ import TodoList from './components/TodoList.vue'
     <footer>
       <div class="container">
         <small>Created by Brad Blanchette &copy; {{ new Date().getFullYear() }}</small>
+        <TodoChangeTheme />
       </div>
     </footer>
   </div>
@@ -38,5 +40,10 @@ import TodoList from './components/TodoList.vue'
 }
 .app footer {
   margin-bottom: 2rem;
+}
+.app footer .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 </style>
