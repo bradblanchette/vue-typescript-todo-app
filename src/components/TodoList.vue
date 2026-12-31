@@ -1,17 +1,18 @@
 <script setup lang="ts">
 import { useTodoStore } from '@/stores/todos'
+import { useSettingsStore } from '@/stores/settings'
 import TodoItem from './TodoItem.vue'
 import TodoCompletedFilter from './TodoCompletedFilter.vue'
 
-const store = useTodoStore()
+const todoStore = useTodoStore()
 </script>
 
 <template>
   <div class="list-controls-container">
-    <TodoCompletedFilter v-if="store.todos.some((todo) => todo.complete)" />
+    <TodoCompletedFilter v-if="todoStore.todos.some((todo) => todo.complete)" />
   </div>
   <ul>
-    <TodoItem v-for="todo in store.todos" :key="todo.id" :todo="todo" />
+    <TodoItem v-for="todo in todoStore.todos" :key="todo.id" :todo="todo" />
   </ul>
 </template>
 
